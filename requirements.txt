@@ -1,0 +1,11 @@
+osmnx
+geopandas
+pandas
+numpy
+scikit-learn
+shapely
+joblib
+folium
+streamlit
+pyproj
+pyogrio
